@@ -6,4 +6,4 @@ Document common failure scenarios
 
 ## Updated
 
-2026-11-29 22:02:48 UTC
+2026-12-01 05:34:06 UTC
